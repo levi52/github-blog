@@ -1,6 +1,168 @@
 {
   "weeks": [
     {
+      "weekId": "2026-W49",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-06",
+      "fetchedAt": "2026-12-04T12:45:49.181Z",
+      "repos": [
+        {
+          "owner": "anthropics",
+          "repo": "formal-math",
+          "url": "https://github.com/anthropics/formal-math",
+          "description": "",
+          "language": "Lean",
+          "langColor": "#ccc",
+          "stars": 1847,
+          "forks": 239,
+          "todayStars": 757
+        },
+        {
+          "owner": "p-e-w",
+          "repo": "heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 45397,
+          "forks": 8493,
+          "todayStars": 2043
+        },
+        {
+          "owner": "elementalsouls",
+          "repo": "Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 35052,
+          "forks": 3461,
+          "todayStars": 10237
+        },
+        {
+          "owner": "zhouxiaoka",
+          "repo": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 21945,
+          "forks": 3059,
+          "todayStars": 4778
+        },
+        {
+          "owner": "mvanhorn",
+          "repo": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 80521,
+          "forks": 7469,
+          "todayStars": 4623
+        },
+        {
+          "owner": "VoltAgent",
+          "repo": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": "",
+          "langColor": "",
+          "stars": 132440,
+          "forks": 14551,
+          "todayStars": 3096
+        },
+        {
+          "owner": "cathrynlavery",
+          "repo": "diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "language": "HTML",
+          "langColor": "#e34c26",
+          "stars": 78976,
+          "forks": 5529,
+          "todayStars": 4878
+        },
+        {
+          "owner": "HKUDS",
+          "repo": "CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 70844,
+          "forks": 6670,
+          "todayStars": 4253
+        },
+        {
+          "owner": "obra",
+          "repo": "superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "langColor": "#89e051",
+          "stars": 332599,
+          "forks": 29808,
+          "todayStars": 6302
+        },
+        {
+          "owner": "google-labs-code",
+          "repo": "stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 16374,
+          "forks": 1892,
+          "todayStars": 2852
+        },
+        {
+          "owner": "stablyai",
+          "repo": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 155645,
+          "forks": 9991,
+          "todayStars": 14192
+        },
+        {
+          "owner": "toeverything",
+          "repo": "AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 82323,
+          "forks": 6221,
+          "todayStars": 3284
+        },
+        {
+          "owner": "yc-software",
+          "repo": "qm",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Multiplayer agent harness for teams",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 16221,
+          "forks": 2018,
+          "todayStars": 436
+        },
+        {
+          "owner": "cursor",
+          "repo": "plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 21524,
+          "forks": 2584,
+          "todayStars": 1666
+        }
+      ]
+    },
+    {
       "weekId": "2026-W48",
       "startDate": "2026-11-23",
       "endDate": "2026-11-29",
