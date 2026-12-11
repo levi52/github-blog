@@ -1,6 +1,212 @@
 {
   "weeks": [
     {
+      "weekId": "2026-W50",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-13",
+      "fetchedAt": "2026-12-11T13:27:59.743Z",
+      "repos": [
+        {
+          "owner": "magnitudedev",
+          "repo": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "langColor": "#dea584",
+          "stars": 17207,
+          "forks": 1469,
+          "todayStars": 6347
+        },
+        {
+          "owner": "jesdga95",
+          "repo": "basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "langColor": "#f34b7d",
+          "stars": 5926,
+          "forks": 1081,
+          "todayStars": 2859
+        },
+        {
+          "owner": "thesysdev",
+          "repo": "openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 22640,
+          "forks": 1761,
+          "todayStars": 5893
+        },
+        {
+          "owner": "Niko1221",
+          "repo": "Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "langColor": "#f34b7d",
+          "stars": 60318,
+          "forks": 6961,
+          "todayStars": 9398
+        },
+        {
+          "owner": "andrewyng",
+          "repo": "openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": "",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 23084,
+          "forks": 3406,
+          "todayStars": 2909
+        },
+        {
+          "owner": "VoltAgent",
+          "repo": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": "",
+          "langColor": "",
+          "stars": 138989,
+          "forks": 15141,
+          "todayStars": 6790
+        },
+        {
+          "owner": "BitterSecurity",
+          "repo": "Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 10878,
+          "forks": 1997,
+          "todayStars": 3337
+        },
+        {
+          "owner": "jundot",
+          "repo": "omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 25440,
+          "forks": 2634,
+          "todayStars": 1179
+        },
+        {
+          "owner": "Infisical",
+          "repo": "infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 33718,
+          "forks": 2933,
+          "todayStars": 2610
+        },
+        {
+          "owner": "langbot-app",
+          "repo": "LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 22638,
+          "forks": 2157,
+          "todayStars": 1916
+        },
+        {
+          "owner": "ArnasDon",
+          "repo": "wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 4361,
+          "forks": 7878,
+          "todayStars": 1372
+        },
+        {
+          "owner": "stablyai",
+          "repo": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 174912,
+          "forks": 11255,
+          "todayStars": 18651
+        },
+        {
+          "owner": "bitcoin",
+          "repo": "bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "language": "C++",
+          "langColor": "#f34b7d",
+          "stars": 92348,
+          "forks": 39882,
+          "todayStars": 1566
+        },
+        {
+          "owner": "jackwener",
+          "repo": "OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "language": "JavaScript",
+          "langColor": "#f1e05a",
+          "stars": 33119,
+          "forks": 3326,
+          "todayStars": 1540
+        },
+        {
+          "owner": "unslothai",
+          "repo": "unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 83257,
+          "forks": 8014,
+          "todayStars": 2496
+        },
+        {
+          "owner": "ethanplusai",
+          "repo": "sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 10477,
+          "forks": 2093,
+          "todayStars": 2255
+        },
+        {
+          "owner": "dmtrKovalenko",
+          "repo": "fframes",
+          "url": "https://github.com/dmtrKovalenko/fframes",
+          "description": "programmatic video rendering framework that is actually fast",
+          "language": "Rust",
+          "langColor": "#dea584",
+          "stars": 6688,
+          "forks": 221,
+          "todayStars": 1789
+        },
+        {
+          "owner": "figma",
+          "repo": "mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "description": "A guide on how to use the Figma MCP server",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 2591,
+          "forks": 301,
+          "todayStars": 304
+        }
+      ]
+    },
+    {
       "weekId": "2026-W49",
       "startDate": "2026-11-30",
       "endDate": "2026-12-06",
