@@ -1,6 +1,179 @@
 {
   "weeks": [
     {
+      "weekId": "2026-W51",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "fetchedAt": "2026-12-18T03:47:34.626Z",
+      "repos": [
+        {
+          "owner": "BitterSecurity",
+          "repo": "Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 19321,
+          "forks": 3260,
+          "todayStars": 8324
+        },
+        {
+          "owner": "twobirdsfly",
+          "repo": "Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 19387,
+          "forks": 1983,
+          "todayStars": 13305
+        },
+        {
+          "owner": "mksglu",
+          "repo": "context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "langColor": "#f1e05a",
+          "stars": 42185,
+          "forks": 2782,
+          "todayStars": 6461
+        },
+        {
+          "owner": "langbot-app",
+          "repo": "LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 25626,
+          "forks": 2380,
+          "todayStars": 4378
+        },
+        {
+          "owner": "magnitudedev",
+          "repo": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "language": "Rust",
+          "langColor": "#dea584",
+          "stars": 21833,
+          "forks": 1798,
+          "todayStars": 5835
+        },
+        {
+          "owner": "koala73",
+          "repo": "worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 95449,
+          "forks": 14620,
+          "todayStars": 3418
+        },
+        {
+          "owner": "openai",
+          "repo": "plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "langColor": "#f1e05a",
+          "stars": 11404,
+          "forks": 1347,
+          "todayStars": 2209
+        },
+        {
+          "owner": "MiniMax-AI",
+          "repo": "minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 3779,
+          "forks": 442,
+          "todayStars": 940
+        },
+        {
+          "owner": "KKKKhazix",
+          "repo": "khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 24141,
+          "forks": 2505,
+          "todayStars": 952
+        },
+        {
+          "owner": "shanraisshan",
+          "repo": "claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "langColor": "#e34c26",
+          "stars": 72681,
+          "forks": 7106,
+          "todayStars": 2256
+        },
+        {
+          "owner": "NousResearch",
+          "repo": "hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 273977,
+          "forks": 62561,
+          "todayStars": 4257
+        },
+        {
+          "owner": "jesdga95",
+          "repo": "basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "language": "C++",
+          "langColor": "#f34b7d",
+          "stars": 8068,
+          "forks": 1289,
+          "todayStars": 2461
+        },
+        {
+          "owner": "hindsightai",
+          "repo": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Hindsight: Agent Memory That Learns",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 74584,
+          "forks": 9224,
+          "todayStars": 6103
+        },
+        {
+          "owner": "forcedotcom",
+          "repo": "sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 1761,
+          "forks": 476,
+          "todayStars": 506
+        },
+        {
+          "owner": "DietrichGebert",
+          "repo": "ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "langColor": "#f1e05a",
+          "stars": 215516,
+          "forks": 12638,
+          "todayStars": 7133
+        }
+      ]
+    },
+    {
       "weekId": "2026-W50",
       "startDate": "2026-12-07",
       "endDate": "2026-12-13",
