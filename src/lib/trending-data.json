@@ -1,6 +1,179 @@
 {
   "weeks": [
     {
+      "weekId": "2026-W52",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "fetchedAt": "2026-12-25T04:27:40.249Z",
+      "repos": [
+        {
+          "owner": "Leonxlnx",
+          "repo": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 12433,
+          "forks": 778,
+          "todayStars": 9476
+        },
+        {
+          "owner": "deepseek-ai",
+          "repo": "3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "language": "C++",
+          "langColor": "#f34b7d",
+          "stars": 12718,
+          "forks": 1332,
+          "todayStars": 2094
+        },
+        {
+          "owner": "fastrepl",
+          "repo": "anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "language": "Rust",
+          "langColor": "#dea584",
+          "stars": 14252,
+          "forks": 1055,
+          "todayStars": 3757
+        },
+        {
+          "owner": "shanraisshan",
+          "repo": "claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "language": "HTML",
+          "langColor": "#e34c26",
+          "stars": 75723,
+          "forks": 7328,
+          "todayStars": 3798
+        },
+        {
+          "owner": "kalil0321",
+          "repo": "reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 10291,
+          "forks": 958,
+          "todayStars": 3416
+        },
+        {
+          "owner": "google-gemini",
+          "repo": "gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 8073,
+          "forks": 798,
+          "todayStars": 2406
+        },
+        {
+          "owner": "openai",
+          "repo": "plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "language": "JavaScript",
+          "langColor": "#f1e05a",
+          "stars": 13089,
+          "forks": 1519,
+          "todayStars": 2416
+        },
+        {
+          "owner": "Ray-lea",
+          "repo": "Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+          "language": "Rust",
+          "langColor": "#dea584",
+          "stars": 36352,
+          "forks": 1183,
+          "todayStars": 11887
+        },
+        {
+          "owner": "HKUDS",
+          "repo": "Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 43498,
+          "forks": 6844,
+          "todayStars": 3183
+        },
+        {
+          "owner": "sickn33",
+          "repo": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 54938,
+          "forks": 7858,
+          "todayStars": 3231
+        },
+        {
+          "owner": "0x4m4",
+          "repo": "hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 16739,
+          "forks": 3395,
+          "todayStars": 2115
+        },
+        {
+          "owner": "anomalyco",
+          "repo": "rune",
+          "url": "https://github.com/anomalyco/rune",
+          "description": "Rune: Native UI framework",
+          "language": "Rust",
+          "langColor": "#dea584",
+          "stars": 14506,
+          "forks": 666,
+          "todayStars": 3444
+        },
+        {
+          "owner": "commaai",
+          "repo": "openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 66767,
+          "forks": 11711,
+          "todayStars": 1845
+        },
+        {
+          "owner": "immich-app",
+          "repo": "immich",
+          "url": "https://github.com/immich-app/immich",
+          "description": "High performance self-hosted photo and video management solution.",
+          "language": "TypeScript",
+          "langColor": "#3178c6",
+          "stars": 123927,
+          "forks": 8074,
+          "todayStars": 2210
+        },
+        {
+          "owner": "NVIDIA",
+          "repo": "garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "description": "the LLM vulnerability scanner",
+          "language": "Python",
+          "langColor": "#3572A5",
+          "stars": 13039,
+          "forks": 1926,
+          "todayStars": 2487
+        }
+      ]
+    },
+    {
       "weekId": "2026-W51",
       "startDate": "2026-12-14",
       "endDate": "2026-12-20",
